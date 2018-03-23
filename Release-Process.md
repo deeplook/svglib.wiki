@@ -1,9 +1,9 @@
-The current release process has a couple of shortcomings, like:
+The current release process has a couple of shortcomings, like being:
 
-- it is undefined
-- it is not reproducible
-- it is executed very rarely
-- it takes too much time to execute
+- undefined
+- not reproducible
+- executed very rarely
+- too slow to execute completely manually
 
 The goal should be to create a release process addressing these issues, that is also:
 
