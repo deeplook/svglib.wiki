@@ -11,7 +11,7 @@ The goal should be to create a release process addressing these issues, that is 
 - easy to execute
 - following existing best practices
 
-A first step could be to collect such best practices. These could be other repositories containing single modules and/or dedicated packages addressing this release issue. For the time being the following list should suffice to do that.
+A first step could be to collect such best practices. These could be other repositories containing single modules and/or dedicated packages addressing this release issue. For the time being the following list should be a good starting point to do that.
 
 Candidate Best Practices
 
