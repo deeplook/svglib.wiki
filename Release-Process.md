@@ -5,7 +5,7 @@ The current release process has a couple of shortcomings, like:
 - it is executed very rarely
 - it takes too much time to execute
 
-The goal should be to create a release process addressing these issues, and should also be:
+The goal should be to create a release process addressing these issues, that is also:
 
 - highly automated
 - easy to execute
