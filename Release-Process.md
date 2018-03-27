@@ -17,3 +17,5 @@ Candidate Best Practices
 
 - https://github.com/alerta/alerta/blob/831940c93651b1f8412267954407339640b057b9/pypi.md
 - https://github.com/pallets/flask/blob/4309c7c6ea51e5797604c43ba858e5ebe1fb1674/scripts/make-release.py
+- https://github.com/pydata/pandas/wiki/Release-Checklist
+- http://nipy.bic.berkeley.edu/nightly/nibabel/doc/devel/make_release.html
