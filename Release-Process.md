@@ -19,3 +19,4 @@ Candidate Best Practices
 - https://github.com/pallets/flask/blob/4309c7c6ea51e5797604c43ba858e5ebe1fb1674/scripts/make-release.py
 - https://github.com/pydata/pandas/wiki/Release-Checklist
 - http://nipy.bic.berkeley.edu/nightly/nibabel/doc/devel/make_release.html
+- https://github.com/audreyr/cookiecutter-pypackage
